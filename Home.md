@@ -20,5 +20,4 @@ The main function is M0_toPD.m
 
 ## Software requirements
 MATLAB - http://www.mathworks.com/products/matlab/
-Vistasoft - https://github.com/vistalab/vistasoft
-mrQ - https://github.com/mezera/mrQ
+
