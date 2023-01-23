@@ -13,9 +13,10 @@ The main function is M0_toPD.m
 * Qmap factor - the ratio between the values of the M0 image and the Qmap imgae. For M0 and T1, it is 1.
 
 ## Outputs:
-* logname - 
+* PD file with a fixed bias field.
 
 
 ## Software requirements
 MATLAB - http://www.mathworks.com/products/matlab/
 Vistasoft - https://github.com/vistalab/vistasoft
+mrQ - https://github.com/mezera/mrQ
