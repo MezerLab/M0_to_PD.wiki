@@ -15,6 +15,8 @@ The main function is M0_toPD.m
 ## Outputs:
 * PD file with a fixed bias field.
 
+## Example Data:
+
 
 ## Software requirements
 MATLAB - http://www.mathworks.com/products/matlab/
