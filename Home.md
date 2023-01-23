@@ -20,5 +20,7 @@ The main function is M0_toPD.m
 In the example data repository you'll find example M0, T1, segmentation and brain mask images, as well as the expected output (WF image).
 
 ## Software requirements
-MATLAB - http://www.mathworks.com/products/matlab/
+* MATLAB - http://www.mathworks.com/products/matlab/
+* Vistasoft - https://github.com/vistalab/vistasoft
+
 
