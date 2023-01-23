@@ -11,13 +11,13 @@ The main function is M0_toPD.m
 * BM file - brain mask. 0 outside the brain, 1 inside the brain.
 * Qmap file - some image that possesses a linear relationship with the PD-weighted image.
 * seg file - a segmentation image of the same size as the previous images, that contains a segmentation of tissue types - typically GM, WM and CSF.
-* Qmap factor - the ratio between the values of the M0 image and the Qmap imgae. For M0 and T1, it is 1.
+* Qmap factor - the ratio between the values of the M0 image and the Qmap image. For M0 and T1, it is 1.
 
 ## Outputs:
 * PD file with a fixed bias field.
 
 ## Example Data:
-
+In the example data repository you'll find example M0, T1, segmentation and brain mask images, as well as the expected output (WF image).
 
 ## Software requirements
 MATLAB - http://www.mathworks.com/products/matlab/
